@@ -4,6 +4,12 @@ Converts clinical summaries into empathetic WhatsApp messages with full PII prot
 
 ---
 
+## 3-Minute Demo Video
+watch (unlisted): https://youtu.be/XGF47hDr89o
+
+## PPT
+view- https://docs.google.com/presentation/d/186GyU4E1ftjmoGJY3DDK7X_E9m3SbcED/edit?usp=sharing&ouid=109254946157696242849&rtpof=true&sd=true
+
 ## File Structure
 
 ```
