@@ -1,0 +1,19 @@
+# ── Web framework ─────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn==0.29.0
+
+# ── Security & Auth ───────────────────────────────────────────
+python-jose[cryptography]==3.3.0   # JWT tokens (free, open source)
+passlib[bcrypt]==1.7.4             # Password hashing (free, open source)
+python-multipart==0.0.9            # Form data (needed for login form)
+
+# ── AI & NLP ──────────────────────────────────────────────────
+groq==0.9.0                        # Groq AI SDK (free tier)
+# spacy>=3.8.0                       # NER-based PII detection (free, open source)
+
+# ── PDF support ───────────────────────────────────────────────
+PyMuPDF==1.24.11                   # PDF text extraction (free, open source)
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv==1.0.1               # Load .env file
+pydantic==2.7.1                    # Data validation
